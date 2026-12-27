@@ -1,0 +1,5 @@
+.git
+.wrangler
+*.zip
+README.md
+wrangler.jsonc
